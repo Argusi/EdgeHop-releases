@@ -2,6 +2,16 @@
 
 ## [Unreleased]
 
+## [0.5.4] - 2026-12-03
+
+### Fixed
+- Locking the phone while EdgeHop was setting up its USB mouse could leave the cable not working until it was
+  plugged in again: EdgeHop tried five times in four seconds. It now waits 1 s, then 10 s, 30 s and a minute
+  between tries, opens a failing connection once per try instead of nine times, and still connects the moment
+  you unlock (when the phone app is connected).
+- Plugging the phone in no longer shows "Phone found: install the EdgeHop USB driver" for the split second
+  before the driver loads. Phone problems are shown only if they last 3 seconds.
+
 ## [0.5.3] - 2026-12-03
 
 ### Changed
