@@ -92,6 +92,11 @@ limits** and make sure EdgeHop isn't a sleeping app.
   or the quick-settings tile.
 - Passwords copied from a password manager are left out on purpose.
 
+**Google Play Protect asks about EdgeHop when installing or updating**
+Apps from outside the Play Store are new to Google, so Play Protect may show *App scan recommended*.
+**Scan app** sends the app file to Google to check, then the install carries on; **Don't install app**
+cancels it. Either way your phone stays as it was until the install finishes.
+
 **The pairing code doesn't match**
 Press **Cancel** on both. Different codes mean the two aren't talking to each other directly, or another PC
 answered; make sure only your PC runs EdgeHop and try again.

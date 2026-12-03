@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-12-02
+
+### Changed
+- The phone app is much smaller: about 1.6 MB instead of 23 MB, so it downloads and updates faster.
+- The README explains what each of the phone app's permissions is for, what goes between the phone and the
+  PC, and how to fix common problems (including Google Play Protect's "App scan recommended" prompt).
+
 ## [0.4.0] - 2026-12-02
 
 ### Added
