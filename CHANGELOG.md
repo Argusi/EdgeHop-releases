@@ -2,6 +2,19 @@
 
 ## [Unreleased]
 
+## [0.5.5] - 2026-12-03
+
+### Changed
+- A broken USB connection is no longer announced on its own: it usually means the phone is locked and not in
+  use. When you push to the edge to hop and the phone isn't working, EdgeHop tells you then (unlock the phone,
+  or unplug it and plug it back in). Problems that need you anyway, like a missing driver, still show at once.
+
+### Fixed
+- 0.5.4's slower retries were skipped by EdgeHop's 5-second check, which reopened a broken connection every
+  5 seconds; now nothing reopens it before its wait is over.
+- After 0.5.4, a replug could be taken for the same broken connection and left "can't open it" for up to a
+  minute; a replug now connects at once again.
+
 ## [0.5.4] - 2026-12-03
 
 ### Fixed
