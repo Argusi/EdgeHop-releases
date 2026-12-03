@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-02
+
+### Added
+- Type on the phone: while the phone has the mouse, the PC keyboard types on it too, as a real USB keyboard
+  (the phone's own keyboard layout applies). Ctrl+Alt+Esc still brings the mouse back; volume and media keys
+  stay on the PC. Turn it off in Settings with "Type on the phone while it has the mouse".
+
 ## [0.1.0] - 2026-12-02
 
 First release.
