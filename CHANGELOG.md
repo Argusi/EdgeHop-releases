@@ -2,6 +2,23 @@
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-02
+
+### Added
+- **The EdgeHop phone app** (optional, Android 10 or later), linked to the PC over your Wi-Fi. Pair once with a
+  6-digit code shown on both screens; the link is encrypted. Get `EdgeHop-x.y.z-android.apk` from the release
+  page; Settings has a link while no phone is paired.
+- Automatic phone screens: with the app, EdgeHop knows when you fold, unfold or turn the phone and switches to
+  the matching screen by itself, using the phone's exact size. Turn it off in Settings.
+- Copied text goes both ways. PC to phone when the mouse hops over; phone to PC after Ctrl+C or a right-click
+  Copy on the phone, and when you press Ctrl+V on the PC (so a copy made by touch pastes too). The app also has
+  **Send to PC** in the share menu, the text selection menu and a quick-settings tile. Password manager copies
+  aren't sent. Turn it off in Settings with "Share copied text with the phone".
+- The phone app updates itself from GitHub, like the PC app.
+- If Windows treats your Wi-Fi as a Public network (which blocks the phone app), EdgeHop says so and offers to
+  switch it to Private.
+- The setup adds a Windows Firewall rule for the phone app: port 47920, private networks only, EdgeHop only.
+
 ## [0.3.0] - 2026-12-02
 
 ### Added
