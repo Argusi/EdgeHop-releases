@@ -60,7 +60,6 @@ mouse and keyboard.
 | **Background use** (battery) | So Android doesn't close the link to save battery. |
 | **Display over other apps** | Android lets only the app in front read the clipboard. After Ctrl+C on the phone, or Ctrl+V on the PC, EdgeHop shows an invisible 1-pixel window for a moment so it may read it, then removes it. Nothing is drawn on screen; the on-screen keyboard may close. |
 | **Install unknown apps** (asked at the first update) | So the app can install its own updates from this page. It installs only EdgeHop updates, each checked against the checksum GitHub publishes. |
-| **Start at boot** | To reconnect after the phone restarts (only if the link is switched on). |
 | **Accessibility: EdgeHop Wi-Fi mouse** (only if you turn it on) | To be the phone's mouse and keyboard without the cable: draw the pointer, tap and swipe where you click and scroll, and type into the field you're in (it reads that field's text to edit it). It acts only on what your paired PC sends and sends nothing back. |
 
 **What goes between the phone and the PC:** the phone's screen size and rotation, and copied text, plus

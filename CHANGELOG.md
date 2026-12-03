@@ -2,6 +2,19 @@
 
 ## [Unreleased]
 
+## [0.5.3] - 2026-12-03
+
+### Changed
+- The phone app no longer starts by itself when the phone starts up: after a restart it stays quiet until you
+  open it. (It still reconnects after updating itself.) If you've turned on the Wi-Fi mouse, Android starts that
+  service at start-up as it does every accessibility service; on its own it does nothing.
+
+### Fixed
+- When Windows reports the phone's USB connection as not working, EdgeHop no longer tries to open it several
+  times a second; it backs off (up to 10 seconds) and still notices a replug at once.
+- The log now records each step of starting up, so a start that hangs (one did after the 0.5.2 update) shows
+  where.
+
 ## [0.5.2] - 2026-12-03
 
 ### Fixed
