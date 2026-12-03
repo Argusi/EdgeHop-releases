@@ -38,6 +38,70 @@ private aren't sent.
 The app updates itself from these releases (it asks once to be allowed to install apps). The PC must treat your
 Wi-Fi as a **Private** network; if Windows switched it to Public, EdgeHop offers to switch it back.
 
+### What the app's permissions are for
+
+| Android asks for | Why |
+|---|---|
+| **Notifications** | The "Connected to your PC" notification that keeps the link running, and the "update available" notice. |
+| **Devices on your local network** (Android 17) | To find the PC on your Wi-Fi and connect to it. |
+| **Background use** (battery) | So Android doesn't close the link to save battery. |
+| **Display over other apps** | Android lets only the app in front read the clipboard. After Ctrl+C on the phone, or Ctrl+V on the PC, EdgeHop shows an invisible 1-pixel window for a moment so it may read it, then removes it. Nothing is drawn on screen; the on-screen keyboard may close. |
+| **Install unknown apps** (asked at the first update) | So the app can install its own updates from this page. It installs only EdgeHop updates, each checked against the checksum GitHub publishes. |
+| **Start at boot** | To reconnect after the phone restarts (only if the link is switched on). |
+
+**What goes between the phone and the PC:** the phone's screen size and rotation, and copied text, plus
+small "still there?" messages. Nothing else: no contacts, files, photos, location or keystrokes (typing on the
+phone goes over the USB cable as a keyboard, not through the app).
+
+**Where it goes:** only to the PC you paired with, directly over your own network. Pairing compares a 6-digit
+code on both screens so no one can slip in between, and everything after that is encrypted (AES-256). The PC
+only accepts the app on networks Windows calls Private. Neither app sends anything to the internet except a
+daily update check with GitHub. Copies that a password manager marks as private aren't sent, in either
+direction.
+
+## Troubleshooting
+
+**The tray icon isn't green / the phone isn't found over USB**
+- *Phone found: install the EdgeHop USB driver*: right-click the tray icon, **Install EdgeHop USB driver…**.
+- *Phone needs a replug*: unplug the cable and plug it back in.
+- *USB mode EdgeHop can't use*: pull down the phone's notification shade, tap the USB notification and choose
+  **File transfer**.
+- *Can't open it*: close other phone tools that hold the USB connection (Samsung Smart Switch, Android Studio,
+  some backup apps), then replug.
+- Use a data cable: some charging cables carry no data.
+
+**The phone pointer doesn't land where the PC pointer left, or drifts**
+- On the phone: **Settings**, search **pointer**, turn off **Enhance pointer precision**.
+- Measure that phone screen again (Settings, **Measure a screen…**), or let the phone app switch screens for you.
+
+**The phone app says "Looking for your PC…" and never connects**
+1. The phone and PC must be on the same Wi-Fi (not the phone on mobile data, not a guest network).
+2. If the tray says *network is Public*, click it and make your home network Private. Windows sometimes
+   switches a network to Public by itself.
+3. Reinstalling EdgeHop on the PC puts its firewall rule back, if a security tool removed it.
+4. Some routers keep devices apart ("AP isolation" or "client isolation"); turn that off for your home network.
+
+**The app keeps disconnecting**
+In the app, tap **Allow background use**. On Samsung phones also check **Settings → Battery → Background usage
+limits** and make sure EdgeHop isn't a sleeping app.
+
+**Copied text doesn't come over**
+- In EdgeHop's Settings on the PC, **Share copied text with the phone** must be on.
+- Phone to PC needs **Display over other apps** allowed for EdgeHop (the app shows a button if it isn't).
+- A copy made by touch reaches the PC when you press Ctrl+V on the PC, or with **Send to PC** in the share menu
+  or the quick-settings tile.
+- Passwords copied from a password manager are left out on purpose.
+
+**The pairing code doesn't match**
+Press **Cancel** on both. Different codes mean the two aren't talking to each other directly, or another PC
+answered; make sure only your PC runs EdgeHop and try again.
+
+**Start over with pairing**
+In the app, **Forget this PC**; on the PC, Settings → **Forget the paired phone**. Then open the app again.
+
+**Something else**
+The tray menu's **Open log** shows what EdgeHop did. To report a problem, open an [issue](https://github.com/Argusi/EdgeHop-releases/issues) with the last lines.
+
 ## Requirements
 
 - Windows 10 or 11, 64-bit.
