@@ -2,6 +2,25 @@
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-02
+
+### Added
+- Arrange the phone beside your screen: in Settings, drag the phone to where it sits and drag its corner to its real size. The pointer crosses only where phone and screen overlap, heights line up as they look, and the phone can hang past the end of the screen. Each phone screen (folded, unfolded) keeps its own place.
+
+- Keep the phone awake: while it's connected and the PC is in use, the phone's screen doesn't time out and lock.
+  On by default; turn it off in Settings. When the PC locks or sleeps, the phone times out as usual.
+- Sideways scrolling (tilt wheel, two-finger sideways swipe) works on the phone.
+
+### Fixed
+- After an update, EdgeHop restarted with administrator rights; it now restarts as you.
+- Ctrl+Alt+F while the phone has control switches phone screens (it typed an "f" on the PC).
+- Keys no longer stay held on the phone after a UAC prompt or Ctrl+Alt+Del.
+- If another program moves the PC pointer while the phone has control, the phone pointer no longer drifts.
+- EdgeHop notices if Windows drops its mouse or keyboard hook, returns control to the PC and puts the hook back.
+- Lighter on the PC: ordinary mouse movement costs almost nothing; the tray menu opens faster.
+- A phone that stops answering is noticed within half a second instead of five.
+- A damaged settings file is kept as settings.json.bad instead of being overwritten.
+
 ## [0.2.0] - 2026-12-02
 
 ### Added
