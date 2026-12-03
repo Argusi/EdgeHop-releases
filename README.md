@@ -38,6 +38,18 @@ private aren't sent.
 The app updates itself from these releases (it asks once to be allowed to install apps). The PC must treat your
 Wi-Fi as a **Private** network; if Windows switched it to Public, EdgeHop offers to switch it back.
 
+### Without the cable: Wi-Fi mouse (preview)
+
+With the app's *EdgeHop Wi-Fi mouse* turned on, the PC's mouse and keyboard work the phone over Wi-Fi when it
+isn't plugged in (plugged in, the cable is used). To turn it on: in the app, **Open accessibility settings**,
+then **Installed apps**, **EdgeHop Wi-Fi mouse**, on. If Android says it's a *restricted setting*: open App info
+for EdgeHop, tap **⋮**, **Allow restricted settings**, and try again.
+
+Over Wi-Fi the app draws the PC's pointer and acts for it: a click taps, holding the button long-presses,
+dragging and the wheel scroll, right click and Esc go Back, the Windows key goes Home, and typing goes into the
+field you're in. Not yet: dragging items to move them (rearranging icons, say), and keyboard layouts other
+than US. Over the cable everything works as on a real mouse and keyboard.
+
 ### What the app's permissions are for
 
 | Android asks for | Why |
@@ -48,10 +60,12 @@ Wi-Fi as a **Private** network; if Windows switched it to Public, EdgeHop offers
 | **Display over other apps** | Android lets only the app in front read the clipboard. After Ctrl+C on the phone, or Ctrl+V on the PC, EdgeHop shows an invisible 1-pixel window for a moment so it may read it, then removes it. Nothing is drawn on screen; the on-screen keyboard may close. |
 | **Install unknown apps** (asked at the first update) | So the app can install its own updates from this page. It installs only EdgeHop updates, each checked against the checksum GitHub publishes. |
 | **Start at boot** | To reconnect after the phone restarts (only if the link is switched on). |
+| **Accessibility: EdgeHop Wi-Fi mouse** (only if you turn it on) | To be the phone's mouse and keyboard without the cable: draw the pointer, tap and swipe where you click and scroll, and type into the field you're in (it reads that field's text to edit it). It acts only on what your paired PC sends and sends nothing back. |
 
 **What goes between the phone and the PC:** the phone's screen size and rotation, and copied text, plus
-small "still there?" messages. Nothing else: no contacts, files, photos, location or keystrokes (typing on the
-phone goes over the USB cable as a keyboard, not through the app).
+small "still there?" messages. With the Wi-Fi mouse on, also the PC's pointer, clicks, wheel and keys, from
+the PC to the phone. Nothing else: no contacts, files, photos or location, and nothing the phone shows goes to
+the PC. Over the cable, typing goes to the phone as a USB keyboard, not through the app.
 
 **Where it goes:** only to the PC you paired with, directly over your own network. Pairing compares a 6-digit
 code on both screens so no one can slip in between, and everything after that is encrypted (AES-256). The PC
@@ -103,6 +117,11 @@ answered; make sure only your PC runs EdgeHop and try again.
 
 **Start over with pairing**
 In the app, **Forget this PC**; on the PC, Settings → **Forget the paired phone**. Then open the app again.
+
+**Wi-Fi mouse: the pointer doesn't hop onto the phone without the cable**
+- In the app, the *Without the cable* section must say the Wi-Fi mouse is on, and the app must be connected.
+- On the PC, Settings: **Without the cable, use the phone over Wi-Fi** must be ticked.
+- The tray menu says *Phone connected over Wi-Fi (no cable)* when it's ready.
 
 **Something else**
 The tray menu's **Open log** shows what EdgeHop did. To report a problem, open an [issue](https://github.com/Argusi/EdgeHop-releases/issues) with the last lines.

@@ -2,6 +2,18 @@
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-03
+
+### Added
+- **Wi-Fi mouse (preview): use the phone without the USB cable.** Turn on *EdgeHop Wi-Fi mouse* in the phone's
+  accessibility settings (the app has a button for it). When the phone isn't plugged into the PC, the pointer
+  still hops onto it at the screen edge, over Wi-Fi: the app draws the PC's pointer and turns clicks into taps
+  (held: long press), drags and the wheel into swipes, and typing into text in the field you're in. Right
+  click and Esc = Back; the Windows key = Home. Plugged in, the cable is used as before. Turn it off on the PC
+  in Settings with "Without the cable, use the phone over Wi-Fi".
+- Known limits over Wi-Fi: dragging items to move them (rearranging icons, say) doesn't work, only scrolling;
+  typing uses the US keyboard layout; scrolling by dragging moves a little less than the mouse.
+
 ## [0.4.1] - 2026-12-02
 
 ### Changed
