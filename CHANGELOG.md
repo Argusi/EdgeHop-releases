@@ -2,6 +2,30 @@
 
 ## [Unreleased]
 
+## [0.5.2] - 2026-12-03
+
+### Fixed
+- The phone app said "Starting…" while "Connect to the PC" was off; it now says it's off.
+- When setting up the phone's USB mouse failed, EdgeHop retried at once, hundreds of times a second, which left
+  the phone's USB connection not working until it was plugged in again. The cause: a locked phone refuses a
+  new USB mouse (for example when EdgeHop starts while the phone is locked). EdgeHop now waits a little longer
+  after each failure (up to 10 seconds), and the phone app tells it the moment you unlock, so it connects then.
+- Wi-Fi mouse: a quick swipe (pressed, moved and let go within about half a second) now works like a finger's:
+  it flings lists and opens the notifications and the app drawer, which before slid and sprang back. Slower
+  drags still follow the pointer.
+
+### Added
+- Wi-Fi mouse: typing uses the PC's keyboard layout, so accents (including accent keys), AltGr characters
+  and Caps Lock come out as on the PC. Before, it was the US layout only.
+- Wi-Fi mouse: hopping onto the phone turns its screen on, as the cable's mouse does. A locked phone stays
+  locked.
+
+### Changed
+- Fewer Windows notifications: EdgeHop now notifies only when something needs you (an update, the USB driver,
+  a replug, the phone's USB mode, a Public network). Phone and app connecting, disconnecting and switching
+  screens no longer notify; the tray icon and its menu show them. The same problem doesn't repeat within a
+  minute.
+
 ## [0.5.1] - 2026-12-03
 
 ### Fixed

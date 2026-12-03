@@ -46,9 +46,10 @@ then **Installed apps**, **EdgeHop Wi-Fi mouse**, on. If Android says it's a *re
 for EdgeHop, tap **⋮**, **Allow restricted settings**, and try again.
 
 Over Wi-Fi the app draws the PC's pointer and acts for it: a click taps, holding the button long-presses,
-dragging and the wheel scroll, right click and Esc go Back, the Windows key goes Home, and typing goes into the
-field you're in. Not yet: dragging items to move them (rearranging icons, say), and keyboard layouts other
-than US. Over the cable everything works as on a real mouse and keyboard.
+dragging and the wheel scroll (a quick swipe flings and opens the notifications), right click and Esc go Back, the Windows key goes Home, and typing goes into the
+field you're in, in the PC's keyboard layout (accents and AltGr too). Hopping over turns the phone's screen on.
+Not yet: dragging items to move them (rearranging icons, say). Over the cable everything works as on a real
+mouse and keyboard.
 
 ### What the app's permissions are for
 
