@@ -2,6 +2,21 @@
 
 ## [Unreleased]
 
+## [0.5.1] - 2026-12-03
+
+### Fixed
+- Wi-Fi mouse: the pointer stayed on the phone's screen when the link to the PC dropped (out of Wi-Fi range,
+  say). It now goes away as soon as the link ends, and within about 20 seconds if the PC just goes quiet.
+
+### Added
+- The phone app's notification has a **Turn off** button: pull down the notifications and tap it to switch the
+  app off without opening it. Turn it back on in the app.
+
+### Changed
+- Lighter on the phone's battery: without Wi-Fi the app no longer looks for the PC every 15 seconds; it waits
+  until Wi-Fi comes back (and then finds the PC at once). The Wi-Fi mouse no longer gets a notice from Android
+  each time you switch apps.
+
 ## [0.5.0] - 2026-12-03
 
 ### Added
