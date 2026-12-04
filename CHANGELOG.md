@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+## [0.5.7] - 2026-12-03
+
+### Fixed
+- After a Windows restart, EdgeHop could start without seeing its settings and run on defaults: the phone app
+  then didn't recognise the PC and kept looking for it until EdgeHop was restarted. EdgeHop now waits briefly
+  for its settings, picks them up if they appear later (the phone reconnects on its own), and never saves
+  defaults over them, so the pairing and measured phone screens are kept.
+
 ## [0.5.6] - 2026-12-03
 
 ### Changed
