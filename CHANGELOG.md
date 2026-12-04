@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.5.6] - 2026-12-03
+
+### Changed
+- Phone app: the ongoing "Connection to the PC" notification no longer puts a badge on the EdgeHop icon.
+  Update notices still do.
+
 ## [0.5.5] - 2026-12-03
 
 ### Changed
