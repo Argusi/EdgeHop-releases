@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+## [0.5.8] - 2026-12-04
+
+### Added
+- "Keep the phone awake while connected" is now in the tray icon's right-click menu, and is a switch in the
+  phone app (shown while connected). It's one setting: changing it in either place changes it everywhere.
+  Turned off, the phone's screen can time out at once, also over Wi-Fi.
+
 ## [0.5.7] - 2026-12-03
 
 ### Fixed
