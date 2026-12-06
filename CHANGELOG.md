@@ -2,6 +2,28 @@
 
 ## [Unreleased]
 
+## [0.5.9] - 2026-12-05
+
+### Added
+- Copied images go between the PC and the phone, like copied text: a picture or screenshot copied on the PC is
+  on the phone's clipboard when the mouse hops over, and an image copied on the phone (Ctrl+C, or Send to PC)
+  lands on the PC's clipboard. With the cable or over Wi-Fi; either way it travels over the phone app's Wi-Fi
+  link. Up to 24 MB. When the clipboard holds text as well, the text is sent. Needs the updated phone app.
+- With the cable: press and drag sideways on the phone to swipe like a finger (home screen pages, photos,
+  tabs). Android doesn't take a mouse drag sideways as a swipe, so the phone app plays it. A press that moves
+  up or down, or is held still for a moment first (to select text, say), stays an ordinary mouse press. Needs
+  the updated phone app with its Wi-Fi mouse (accessibility service) on.
+
+### Fixed
+- Over Wi-Fi, Ctrl+C now copies text selected anywhere on the phone (a web page, a message), not only in a
+  text box.
+- Over Wi-Fi, a double-click now double-taps (selecting a word, say), even when Wi-Fi delays the clicks.
+- A double-click in a text box selects the word, with the cable or over Wi-Fi, also in editors that don't
+  take a mouse double-click or played taps as one (Google Keep, Samsung Notes): the phone app long-presses the
+  word, as a finger would, so the selection has its handles to drag and the Copy menu.
+- Plugging the cable in while controlling the phone over Wi-Fi left the Wi-Fi pointer showing on the phone.
+- Copying an image on the phone sent its "content://" address to the PC as text.
+
 ## [0.5.8] - 2026-12-04
 
 ### Added
