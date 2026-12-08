@@ -2,6 +2,28 @@
 
 ## [Unreleased]
 
+## [0.6.0] - 2026-12-07
+
+### Fixed
+- The cable and a locked phone get along better. The phone app now tells the PC when the phone locks, so
+  EdgeHop doesn't hop onto a locked phone over the cable (which broke the connection about a second later):
+  the tray says "Phone locked: unlock it to hop", and unlocking makes it ready again at once. If the phone
+  locks while it has the mouse, the mouse comes back to the PC. "Keep the phone awake" pauses while it's
+  locked. Needs the updated phone app.
+- When the cable connection breaks anyway, pushing at the edge tries again at once (at most every 5 s)
+  instead of waiting up to a minute, and the warning shows once per outage instead of on every push (with
+  RocketDock on the same edge it kept coming back).
+- A broken cable connection is no longer reopened nine times in two seconds, which could leave the phone's
+  USB "not functioning" until a replug.
+- The tray no longer flashes "connected" each time it retries a locked phone: it shows connected only once
+  the phone has taken the mouse.
+- The phone app link moves to port 27920 (was 47920). With WSL's mirrored networking on, Windows reserves
+  Linux's temporary ports, which included 47920, so while WSL ran the app link stayed off: no clipboard sync,
+  no Wi-Fi mouse. The setup moves the firewall rule. The updated phone app looks on both ports, so it still
+  finds an older EdgeHop; an older phone app finds this EdgeHop only once it has updated itself.
+- If the app link's port is taken when EdgeHop starts, EdgeHop tries again every 5 seconds instead of leaving
+  the app link off until the next restart.
+
 ## [0.5.9] - 2026-12-05
 
 ### Added
