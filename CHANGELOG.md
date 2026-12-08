@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+## [0.6.1] - 2026-12-07
+
+### Fixed
+- With the phone app off, pushing toward a locked phone over the cable warned "The phone's USB connection
+  isn't working". A phone that refuses the mouse is now taken as locked, without the phone app too: the tray
+  says "Phone locked: unlock it to hop", there's no warning, and a push after unlocking connects at once. The
+  warning is left for a connection that really is broken (unplug and plug the phone back in).
+
 ## [0.6.0] - 2026-12-07
 
 ### Fixed
