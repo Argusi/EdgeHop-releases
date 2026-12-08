@@ -2,6 +2,18 @@
 
 ## [Unreleased]
 
+## [0.6.2] - 2026-12-08
+
+### Changed
+- Tidier cable retry and phone-lock handling inside EdgeHop (one retry clock, one source for whether the
+  phone is locked). One visible effect: after a failed try, the next one now comes on time (1 s, 10 s, ...)
+  instead of at the next 5-second check.
+- A problem notice (driver missing, USB connection not working) is shown once, and again only after the
+  phone has connected or been unplugged, instead of two different repeat rules.
+- "Keep the phone awake" pauses while a phone screen is being measured, and a cable failure during measuring
+  is handled like any other (the tray shows it and EdgeHop tries again).
+- The phone app looks for the PC on port 27920 only (no longer also on 47920, used until 0.5.9).
+
 ## [0.6.1] - 2026-12-07
 
 ### Fixed
