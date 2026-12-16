@@ -2,6 +2,17 @@
 
 ## [Unreleased]
 
+## [0.6.3] - 2026-12-16
+
+### Fixed
+- The mouse kept jumping back to the PC while working on the phone. EdgeHop's check that it still gets the
+  mouse and keyboard went off by mistake and sent the mouse home each time; it now reconnects quietly and the
+  phone keeps the mouse. The log says how long input was missed and which program was in front.
+
+### Changed
+- Push to hop works both ways: going back to the PC takes the same push as going to the phone, a pause starts
+  the push over, and dragging with a button held (selecting text, say) never leaves the phone.
+
 ## [0.6.2] - 2026-12-08
 
 ### Changed
