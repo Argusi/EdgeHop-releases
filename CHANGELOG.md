@@ -2,6 +2,16 @@
 
 ## [Unreleased]
 
+## [0.6.5] - 2026-12-16
+
+### Fixed
+- Folding the phone can lock it while the cover screen stays on, and the PC never heard about it. The phone
+  app now checks the lock after every fold or screen change and tells the PC within half a second.
+
+### Changed
+- After unlocking, the cable comes back about a second sooner: the phone app looks at the lock four times a
+  second instead of once.
+
 ## [0.6.4] - 2026-12-16
 
 ### Fixed
