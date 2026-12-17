@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+## [0.6.4] - 2026-12-16
+
+### Fixed
+- The cable could stay off after unlocking the phone: Android sometimes doesn't tell the phone app about an
+  unlock, so the PC kept waiting for one. When a screen comes on while the PC thinks the phone is locked, the
+  app now checks the lock itself and tells the PC the moment it's unlocked.
+
 ## [0.6.3] - 2026-12-16
 
 ### Fixed
