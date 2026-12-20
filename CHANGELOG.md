@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+## [0.6.6] - 2026-12-20
+
+### Fixed
+- Moving the mouse from the phone back to the PC made the app on the phone shrink and grow for a moment and
+  play a sound. To hide the phone's pointer, EdgeHop briefly took away the phone's keyboard too, and apps
+  redrew themselves for it. EdgeHop now adds a fresh mouse and keyboard before removing the old ones, so the
+  pointer still hides but apps see no change.
+
 ## [0.6.5] - 2026-12-16
 
 ### Fixed
