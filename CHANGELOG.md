@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+## [0.6.7] - 2026-12-20
+
+### Fixed
+- Scrolling with two fingers on a laptop touchpad while the phone had the mouse scrolled the PC instead of
+  the phone. Windows sends touchpad scrolling straight to the window under the pointer, past EdgeHop. While
+  the phone has the mouse, an invisible EdgeHop window now sits under the hidden PC pointer and passes the
+  scrolling on to the phone, up and down and sideways.
+
 ## [0.6.6] - 2026-12-20
 
 ### Fixed
