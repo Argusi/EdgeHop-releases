@@ -82,6 +82,8 @@ direction.
   **File transfer**.
 - *Can't open it*: close other phone tools that hold the USB connection (Samsung Smart Switch, Android Studio,
   some backup apps), then replug.
+- *Still stuck*: unlock the phone, right-click the tray icon, **Reset phone USB…**. It does what a replug does,
+  for the phone only.
 - Use a data cable: some charging cables carry no data.
 
 **The phone pointer doesn't land where the PC pointer left, or drifts**

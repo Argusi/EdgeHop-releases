@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+## [0.6.8] - 2026-12-25
+
+### Added
+- **Reset phone USB…** in the tray menu: restarts the phone's USB connection when the cable link is stuck, in
+  place of unplugging the cable. Windows asks for administrator permission. Only the phone is restarted, not
+  other USB devices.
+
 ## [0.6.7] - 2026-12-20
 
 ### Fixed
